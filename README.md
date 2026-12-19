@@ -19,7 +19,7 @@
 
 ### 🧠 About Me
 
-- 🎓 B.E Computer Science (AI & ML), 2022–2026 — CGPA 8.6
+- 🎓 B.E Computer Science (AI & ML)
 - 🔩 Currently blending **AI/ML** with **embedded systems** — from LLM agents to BMC firmware
 - 🤖 Building intelligent automation with **Agentic AI**, **RAG pipelines**, and **Computer Vision**
 - 🔧 Hands-on with **OpenBMC**, **Redfish**, **D-Bus**, and **IPMI** from my time at American Megatrends (AMI)
